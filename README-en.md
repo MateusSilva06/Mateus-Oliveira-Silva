@@ -9,7 +9,7 @@ Hi, my name is Mateus Oliveira Silva, I live in Diamantina, Minas Gerais. I am a
 These are some of the Programming Languages, Tools and Operating Systems I have solid experience with.
 
 <p align="center">
-    <img alt="Stats" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alan-b-lima&layout=compact&langs_count=6&locale=en&theme=dark">
+    <img alt="Stats" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MateusSilva06&layout=compact&langs_count=6&locale=en&theme=dark">
 </p>
 
 <p align="center">

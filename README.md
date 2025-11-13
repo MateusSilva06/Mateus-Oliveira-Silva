@@ -9,7 +9,7 @@ Oi, meu nome é Mateus Oliveira Silva, eu moro em Diamantina, Minas Gerais. Eu s
 Aqui estão listadas Linguagens de Programação, Ferramentas e Sistemas Operacionais com os quais eu tenho experiência.
 
 <p align="center">
-    <img alt="Stats" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alan-b-lima&layout=compact&langs_count=6&locale=pt-br&theme=dark">
+    <img alt="Stats" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MateusSilva06&layout=compact&langs_count=6&locale=pt-br&theme=dark">
 </p>
 
 <p align="center">
